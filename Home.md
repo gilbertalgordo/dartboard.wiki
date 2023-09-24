@@ -9,3 +9,5 @@ Welcome to the dartboard wiki!
 [![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/dartboard/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/dartboard/actions/workflows/msvc.yml)
 
 [![CodeQL](https://github.com/gilbertalgordo/dartboard/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/dartboard/actions/workflows/codeql.yml)
+
+[![CodeQL](https://github.com/gilbertalgordo/dartboard/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/dartboard/actions/workflows/codeql.yml)
