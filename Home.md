@@ -6,3 +6,5 @@ Welcome to the dartboard wiki!
 
 [![Microsoft Defender For Devops](https://github.com/gilbertalgordo/dartboard/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/dartboard/actions/workflows/defender-for-devops.yml)
 
+[![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/dartboard/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/dartboard/actions/workflows/msvc.yml)
+
