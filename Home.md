@@ -11,3 +11,6 @@ Welcome to the dartboard wiki!
 [![CodeQL](https://github.com/gilbertalgordo/dartboard/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/dartboard/actions/workflows/codeql.yml)
 
 [![CodeQL](https://github.com/gilbertalgordo/dartboard/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/dartboard/actions/workflows/codeql.yml)
+
+[![Build and Deploy to GKE](https://github.com/gilbertalgordo/dartboard/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/dartboard/actions/workflows/google.yml)
+
